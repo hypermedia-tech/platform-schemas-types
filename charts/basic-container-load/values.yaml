@@ -3,7 +3,7 @@ serviceName: &svcName basic-service
 nameOverride: *svcName
 serviceCatalog: unset
 basicMonitoring:
-  enabled: true
+  enabled: false
 namespace: default
 environment: unset
 serviceAccount: ""
