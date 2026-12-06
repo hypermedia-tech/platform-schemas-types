@@ -3,6 +3,18 @@ entries:
   basic-container-load:
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-06T05:15:02.766922012Z"
+    description: Basic Container Service Template.
+    digest: 4cb6804584b941d9326435d0ceb525d31a846db7a18d363950fb675eb4892f2d
+    maintainers:
+    - email: bruno@hypermedia.au
+      name: delProfundo
+    name: basic-container-load
+    urls:
+    - https://github.com/hypermedia-tech/platform-schemas-types/releases/download/basic-container-load-1.0.16/basic-container-load-1.0.16.tgz
+    version: 1.0.16
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2026-09-28T13:08:33.263658705Z"
     description: Basic Container Service Template.
     digest: ec87b7f8b9f454f365b177638a8c74036ac5f1a34374f75a0eb9db56ad06cdcb
@@ -218,6 +230,18 @@ entries:
     - https://github.com/hypermedia-tech/hyper-chart-repo/releases/download/basic-container-load-0.0.1/basic-container-load-0.0.1.tgz
     version: 0.0.1
   basic-container-rollout:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-12-06T05:15:02.963706956Z"
+    description: Basic Container Service Rollout Template, can use any rollout strat.
+    digest: 1fdfd2bc1bd67d6bab8858ab03f9ecf44f542ef0cffa1dfa537e5062ff6c159a
+    maintainers:
+    - email: bruno@hypermedia.au
+      name: delProfundo
+    name: basic-container-rollout
+    urls:
+    - https://github.com/hypermedia-tech/platform-schemas-types/releases/download/basic-container-rollout-1.0.44/basic-container-rollout-1.0.44.tgz
+    version: 1.0.44
   - apiVersion: v2
     appVersion: "1.0"
     created: "2026-09-28T13:08:33.457685222Z"
@@ -2363,6 +2387,19 @@ entries:
   ml-inference-load:
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-06T05:15:03.206672951Z"
+    description: ML Inference Service Template for GPU workloads using Hugging Face
+      TGI.
+    digest: cf4d5cdf77915d26c0a684ce308555ed8ad5726426ffe610c34e48989194e0aa
+    maintainers:
+    - email: bruno@hypermedia.au
+      name: delProfundo
+    name: ml-inference-load
+    urls:
+    - https://github.com/hypermedia-tech/platform-schemas-types/releases/download/ml-inference-load-0.0.4/ml-inference-load-0.0.4.tgz
+    version: 0.0.4
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2026-03-15T06:00:22.035334331Z"
     description: ML Inference Service Template for GPU workloads using Hugging Face
       TGI.
@@ -2466,6 +2503,18 @@ entries:
   stateful-container-load:
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-06T05:15:03.542542057Z"
+    description: Stateful Container Service Template.
+    digest: 71b379d01e9738664cc26da38228f5c850c298a6596015606ea8fc2071ecd490
+    maintainers:
+    - email: bruno@hypermedia.au
+      name: delProfundo
+    name: stateful-container-load
+    urls:
+    - https://github.com/hypermedia-tech/platform-schemas-types/releases/download/stateful-container-load-1.0.9/stateful-container-load-1.0.9.tgz
+    version: 1.0.9
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2026-03-15T06:00:22.155865471Z"
     description: Stateful Container Service Template.
     digest: 7bc3821305d82e116c43e8434dc43b921aadd3d2d16b616055cc7312dd2b7efc
@@ -2560,4 +2609,4 @@ entries:
     urls:
     - https://github.com/hypermedia-tech/hyper-chart-repo/releases/download/stateful-container-load-1.0.1/stateful-container-load-1.0.1.tgz
     version: 1.0.1
-generated: "2026-09-28T13:08:33.45862423Z"
+generated: "2026-12-06T05:15:03.542998104Z"
